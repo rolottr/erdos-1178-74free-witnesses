@@ -1,0 +1,14 @@
+{
+  "constants": {
+    "M24_base": 42,
+    "M26_ge": 44,
+    "M27_ge": 48,
+    "M28_ge": 51,
+    "M29_ge": 52,
+    "M30_ge": 55,
+    "M33_ge": 64,
+    "M36_ge": 75,
+    "witnesses_sha256": "dc4d9e297e6c79634f860cdd7676aea2890ca2c590e683f8455d6f17d4ff5e29"
+  },
+  "script_sha256": "3b75fcdd41674051e956758b21c3a0f6e4fafe794f231e93b4b75a5d7c75394d"
+}
